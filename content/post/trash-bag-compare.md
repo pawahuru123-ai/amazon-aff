@@ -1,7 +1,7 @@
 ---
 title: "ゴミ袋(45L・可燃)比較｜Amazon・楽天・Yahoo!の実勢価格まとめ"
-date: 2026-08-11T13:00:00+09:00
-draft: true
+date: 2026-08-11T01:31:00+09:00
+draft: false
 description: "ジャパックス・サニパック・オルディ・フォルタの45Lゴミ袋を、Amazon・楽天・Yahoo!で1枚あたり単価で比較"
 tags: ["ゴミ袋", "日用品比較", "まとめ買い"]
 categories: ["日用品"]
@@ -90,7 +90,18 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B0192QPE9E?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00sou37.o26ma15f.g00sou37.o26mb679/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyusetsupro%2F1908000243%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+良い点:
+- 薄いながらも丈夫で、多くのゴミを収納できる大容量設計
+- 安価で100枚入りとコストパフォーマンスが高いと評価されている
+- 半透明で中身が確認でき、開きやすく使いやすいと感じるユーザーもいる
+- 週2回のゴミ出しでちょうど1年使えたというレビューもある
+
+気になる点:
+- 固いものや尖ったものを入れると破れやすいという指摘がある
+- 開封済み・使用済みのような状態で届いたという配送時の問題報告もある
+
+評価が割れている点:
+- 耐久性について。高評価レビューでは「丈夫」と評価される一方、低評価レビューでは「すぐに破れる」という声もあります
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
@@ -98,7 +109,7 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GS8WQ7M5?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00sou37.o26ma15f.g00sou37.o26mb679/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyusetsupro%2F1457000877%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F5640742.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+現時点でAmazonにレビューが投稿されていない商品でした(執筆時点でレビュー0件)。レビューが集まり次第、追記します。
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
@@ -106,7 +117,14 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B098S853MN?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00qq8t7.o26ma55a.g00qq8t7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2Frs0476%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foasiszakkaten%2F20251016164606-00300.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+良い点:
+- 100枚の袋が取り出しやすく、紙の箱に収まっている
+- 半透明で薄いながらも破れにくいので使いやすい
+- コスパが良く、リピート購入を検討する価値があると感じるユーザーが多い
+- 箱形状の強めの袋に入っているためコンパクトに収納できる
+
+気になる点:
+- 特に大きな不満は見られませんでした
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
@@ -114,12 +132,25 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B094HPZNMJ?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00t06n7.o26ma903.g00t06n7.o26mbdff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodern-pro%2F4902393206433%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F0622936.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+良い点:
+- 厚さ0.03mmの素材で破れにくい
+- 乳白色の半透明で中身が見えづらい
+- 強度があり、重いものや突起のあるものを入れても破れにくい
+- コンパクトに箱に収まっており取り出しやすい
+
+気になる点:
+- 一部で中身が透けると感じるレビューもある
+- 配送時の梱包状態が悪かったという意見がある
+- 以前の製品と比べて透けやすくなったという指摘がある
+- 値段が高いと感じるユーザーもいる
+
+評価が割れている点:
+- 中身の見えづらさについて、星5と星1で意見が分かれています
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
 ## まとめ
-1枚あたりの単価では薄手タイプのサニパック・ジャパックスが優勢ですが、厚みと破れにくさはトレードオフの関係にあります。レビューまとめは収集後に追記します。
+1枚あたりの単価では薄手タイプのサニパック・ジャパックスが優勢ですが、レビューでは「薄い分破れやすい」という声も一定数ありました。厚手のフォルタは単価が高い分、破れにくさへの評価が高い傾向です。用途(生ゴミ中心か、軽いゴミ中心か)に応じて厚みを選ぶのがおすすめです。
 
 ## アフィリエイトリンクについて
 - **Amazon・楽天**: 正式なアフィリエイトリンクです
