@@ -1,7 +1,7 @@
 ---
 title: "紙おむつ(パンツMサイズ)比較｜Amazon・楽天・Yahoo!の実勢価格まとめ"
 date: 2026-08-11T10:00:00+09:00
-draft: true
+draft: false
 description: "メリーズ・グーン・パンパース・ムーニーマンのパンツMサイズを、Amazon・楽天・Yahoo!で1枚あたり単価で比較"
 tags: ["紙おむつ", "日用品比較", "ベビー用品", "まとめ買い"]
 categories: ["日用品"]
@@ -90,7 +90,17 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B0DDY69D3J?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00unb17.o26mabc6.g00unb17.o26mb5ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomichi-store%2Faf42ne5ohzx76mvwsp2rdm7qsm%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901301418579-3.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+良い点:
+- 漏れにくい設計で安心して使用できる
+- 肌触りが良く、子供の寝つきをよくする
+- まとめて購入することで経済的メリットがある
+- 安価に大量購入でき、コストパフォーマンスが高い
+
+気になる点:
+- 特に大きな不満は見られませんでした
+
+評価が割れている点:
+- 購入先による価格差。星1のレビューでは非公式(Amazon以外)の販売サイトでの高額販売を懸念する声がありました
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
@@ -98,7 +108,20 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CKTJ8C3H?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00prke7.o26ma71d.g00prke7.o26mb87e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7175560%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620104.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+良い点:
+- 吸収力が高く、夜間使用でも漏れることなく安心して眠れる
+- コスパが良く、安価でありながら他の高価なオムツと同等の性能を感じられる
+- パンツタイプはテープ式より安定していて、寝返りを打ってもずれにくい
+- Amazonでの定期便やセール利用で手軽に大量購入できる
+
+気になる点:
+- 水っぽいうんちだと漏れることがある
+- 吸収剤面が他商品より少なく感じられ、蒸れで肌に負担がかかることがある
+- パッケージの印刷が溶けているなど品質不良品の報告がある
+- 返品や交換の対応が難しい場合がある
+
+評価が割れている点:
+- 吸収力・漏れ防止性能について。高評価では夜間も安心という声がある一方、低評価では水っぽい・緩いうんちで漏れるという声があります
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
@@ -106,7 +129,20 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CRKSS45T?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00pzd47.o26ma97d.g00pzd47.o26mb269/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F405314%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhikaritv%2F2010125693.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+良い点:
+- 夜間の背中漏れを防ぐ設計(V字ポケットや吸収パッド)が好評
+- 通気性が高く、蒸れにくいと感じられる
+- 薄いのにしっかり吸収し、うんち漏れも防げる
+- 肌に優しく、オムツかぶれ対策として効果的という声がある
+
+気になる点:
+- お腹まわりのゴムがしっかりしているため、朝には跡がついてしまうことがある
+- 少量のおしっこでも強いにおいを感じるという声がある
+- うんちの際に足首から漏れることがある
+
+評価が割れている点:
+- 通気性・吸収力について。高評価では快適さが評価される一方、においや湿り感を指摘する声もあります
+- V字ポケットなどの設計は好評な一方、足首からの漏れを問題視する声もあります
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
@@ -114,12 +150,27 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B0BGXTCRQT?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00q2157.o26madc5.g00q2157.o26mbe24/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funicharm%2F100652%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funicharm-yp%2F100652.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
 
-レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+良い点:
+- 漏れやかぶれの心配が減り、ストレスが軽減されたという声がある
+- 肌触りが良いという評価がある
+- 12kg近くになっても履けるサイズ感がありがたいという声がある
+- 大容量で経済的、夜間の尿量にも対応できるという評価がある
+
+気になる点:
+- サイドテープが2つから1つに変更された点を惜しむ声がある
+- 「ゆるうんちポケット」がなく不安に感じたという声がある
+- 配送時のパッケージの状態が悪かったという報告がある
+- 吸水力が低下し夜間漏れが発生するようになったという声がある
+
+評価が割れている点:
+- ゆるうんちポケットの有無について
+- 配送時のパッケージの状態について
+- 吸水力や品質について
 
 [▲ 比較表へ戻る](#比較表1枚あたりの単価で比較)
 
 ## まとめ
-1枚あたりの単価ではグーン(Yahoo!)が最安ですが、パック枚数はモールごとに異なるため購入時は必ず内容量を確認してください。レビューまとめは収集後に追記します。
+1枚あたりの単価ではグーン(Yahoo!)が最安ですが、レビューを見ると「水っぽいうんちでの漏れやすさ」を指摘する声が複数ありました。パンパースは通気性重視で単価は高めながら夜間の背中漏れ対策への評価が高く、メリーズは価格・品質のバランスが良い、ムーニーマンは大容量で経済的という結果でした。パック枚数はモールごとに異なるため、購入時は必ず内容量を確認してください。
 
 ## アフィリエイトリンクについて
 - **Amazon・楽天・Yahoo!**: すべて正式なアフィリエイトリンクです
