@@ -1,7 +1,7 @@
 ---
 title: "浄水器カートリッジ(ブリタ)比較｜Amazon・楽天・Yahoo!の実勢価格まとめ"
 date: 2026-08-10T18:00:00+09:00
-draft: true
+draft: false
 description: "ブリタ マクストラプロ ピュアパフォーマンスのカートリッジを、Amazon・楽天・Yahoo!で1個あたり単価で比較"
 tags: ["浄水器", "日用品比較", "ブリタ"]
 categories: ["日用品"]

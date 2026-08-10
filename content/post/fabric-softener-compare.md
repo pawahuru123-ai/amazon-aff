@@ -1,7 +1,7 @@
 ---
 title: "柔軟剤 詰め替え比較｜Amazon・楽天・Yahoo!の実勢価格とレビューまとめ"
 date: 2026-08-10T12:40:34+09:00
-draft: true
+draft: false
 description: "レノア・ソフラン・IROKA・ハミングフレアの実際のレビューをもとに柔軟剤を比較しました"
 tags: ["柔軟剤", "日用品比較", "詰め替え"]
 categories: ["日用品"]
