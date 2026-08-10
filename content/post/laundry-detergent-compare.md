@@ -1,0 +1,126 @@
+---
+title: "洗濯洗剤(液体・詰め替え)比較｜Amazon・楽天・Yahoo!の実勢価格まとめ"
+date: 2026-08-11T12:00:00+09:00
+draft: true
+description: "アリエール・アタックZERO・NANOX one・ボールドの液体洗濯洗剤を、Amazon・楽天・Yahoo!で1gあたり単価で比較"
+tags: ["洗濯洗剤", "日用品比較", "詰め替え", "まとめ買い"]
+categories: ["日用品"]
+thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
+---
+# 洗濯洗剤(液体・詰め替え)の価格比較(1gあたり)
+
+<div style="display:flex;flex-wrap:wrap;gap:1em;justify-content:center;margin:1.2em 0;">
+  <a href="#ariel" style="text-align:center;text-decoration:none;">
+    <img src="https://m.media-amazon.com/images/I/915eJYEt68L._AC_SX522_.jpg" alt="アリエール 液体" width="90" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">アリエール</span>
+  </a>
+  <a href="#attack" style="text-align:center;text-decoration:none;">
+    <img src="https://m.media-amazon.com/images/I/81KitSmOTxL._AC_SX522_.jpg" alt="アタックZERO" width="90" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">アタックZERO</span>
+  </a>
+  <a href="#nanox" style="text-align:center;text-decoration:none;">
+    <img src="https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg" alt="NANOX one プロ" width="90" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">NANOX one</span>
+  </a>
+  <a href="#bold" style="text-align:center;text-decoration:none;">
+    <img src="https://m.media-amazon.com/images/I/81NoeWqvSSL._AC_SX522_.jpg" alt="ボールド" width="90" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">ボールド</span>
+  </a>
+</div>
+
+## 比較表(1gあたりの単価で比較)
+
+内容量・パック数がモールごとに違うため、すべて「1gあたりの価格」に揃えて比較できるようにしています。商品名をクリックすると、そのままレビュー欄にジャンプします。
+
+<div style="overflow-x:auto;">
+<table>
+<thead>
+<tr><th>商品</th><th>Amazon</th><th>楽天</th><th>Yahoo!</th></tr>
+</thead>
+<tbody>
+<tr>
+  <td>
+    <img src="https://m.media-amazon.com/images/I/915eJYEt68L._AC_SX522_.jpg" alt="アリエール 液体" width="70"><br>
+    <a href="#ariel">アリエール<br>部屋干し&amp;スポーツ</a>
+  </td>
+  <td><a href="https://www.amazon.co.jp/dp/B0DV5FCVYV?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">2210g<br>¥1,650<br><strong>¥0.75</strong>/g</a></td>
+  <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00u5ny7.o26mae4c.g00u5ny7.o26mb425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnrfonline%2Fnrf0df3e6ba17%2F" target="_blank" rel="nofollow sponsored noopener">2210g<br>¥2,422<br><strong>¥1.10</strong>/g</a></td>
+  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003105.html" target="_blank" rel="nofollow sponsored noopener">2210g×4袋<br>¥6,480<br><strong>¥0.73</strong>/g</a></td>
+</tr>
+<tr>
+  <td>
+    <img src="https://m.media-amazon.com/images/I/81KitSmOTxL._AC_SX522_.jpg" alt="アタックZERO" width="70"><br>
+    <a href="#attack">アタックZERO<br>部屋干し</a>
+  </td>
+  <td><a href="https://www.amazon.co.jp/dp/B0GM6JC7G8?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">2300g<br>¥2,533<br><strong>¥1.10</strong>/g</a></td>
+  <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301466211%2F" target="_blank" rel="nofollow sponsored noopener">2300g<br>¥2,495<br><strong>¥1.08</strong>/g</a></td>
+  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonigirisyouten%2Fyhs-4901301466235-set01.html" target="_blank" rel="nofollow sponsored noopener">2300g(ドラム式専用)<br>¥2,980<br><strong>¥1.30</strong>/g</a></td>
+</tr>
+<tr>
+  <td>
+    <img src="https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg" alt="NANOX one プロ" width="70"><br>
+    <a href="#nanox">NANOX one<br>プロ</a>
+  </td>
+  <td><a href="https://www.amazon.co.jp/dp/B0CBB3P48C?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1730g<br>¥1,388<br><strong>¥0.80</strong>/g</a></td>
+  <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00uluj7.o26ma308.g00uluj7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flgo-2023%2F4903301351054%2F" target="_blank" rel="nofollow sponsored noopener">1730g<br>¥2,180<br><strong>¥1.26</strong>/g</a></td>
+  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fduomitt%2Fduomittx26k-jj1-j8k.html" target="_blank" rel="nofollow sponsored noopener">1730g<br>¥1,943<br><strong>¥1.12</strong>/g</a></td>
+</tr>
+<tr>
+  <td>
+    <img src="https://m.media-amazon.com/images/I/81NoeWqvSSL._AC_SX522_.jpg" alt="ボールド" width="70"><br>
+    <a href="#bold">ボールド<br>フレッシュサボン</a>
+  </td>
+  <td><a href="https://www.amazon.co.jp/dp/B0F1FPSJ5X?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1950g<br>¥1,290<br><strong>¥0.66</strong>/g</a></td>
+  <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00tzkt7.o26mac3f.g00tzkt7.o26mb5b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaccama%2F2417-003784%2F" target="_blank" rel="nofollow sponsored noopener">1950g<br>¥1,600<br><strong>¥0.82</strong>/g</a></td>
+  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003243.html" target="_blank" rel="nofollow sponsored noopener">1950g×6袋<br>¥7,980<br><strong>¥0.68</strong>/g</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+※価格・内容量は調査時点(2026年8月11日)のものです。最新価格は各リンク先でご確認ください。
+※Yahoo!のアタックZEROは「ドラム式専用」ラインのみ確認できたため、他モールの「部屋干し」ラインとは香り成分が異なる場合があります。
+
+1gあたりで見ると、**ボールド(Amazon)が¥0.66で最安**でした。柔軟剤入りで洗濯槽まで一度に洗える手軽さも人気の理由のようです。NANOX oneはAmazonでは特に安く、モールによる価格差が大きい商品でした。
+
+## 商品ごとのレビュー要約
+
+<h3 id="ariel">アリエール 液体 部屋干し&amp;スポーツ 2210g</h3>
+
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0DV5FCVYV?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00u5ny7.o26mae4c.g00u5ny7.o26mb425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnrfonline%2Fnrf0df3e6ba17%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003105.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+
+レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+
+[▲ 比較表へ戻る](#比較表1gあたりの単価で比較)
+
+<h3 id="attack">アタックZERO 部屋干し 2300g</h3>
+
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GM6JC7G8?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301466211%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonigirisyouten%2Fyhs-4901301466235-set01.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+
+レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+
+[▲ 比較表へ戻る](#比較表1gあたりの単価で比較)
+
+<h3 id="nanox">NANOX one プロ 1730g</h3>
+
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CBB3P48C?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uluj7.o26ma308.g00uluj7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flgo-2023%2F4903301351054%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fduomitt%2Fduomittx26k-jj1-j8k.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+
+レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+
+[▲ 比較表へ戻る](#比較表1gあたりの単価で比較)
+
+<h3 id="bold">ボールド フレッシュサボン 1950g</h3>
+
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0F1FPSJ5X?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00tzkt7.o26mac3f.g00tzkt7.o26mb5b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaccama%2F2417-003784%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003243.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+
+レビュー収集中です。実際のレビュー本文を貼り付け次第、良い点・気になる点をまとめます。
+
+[▲ 比較表へ戻る](#比較表1gあたりの単価で比較)
+
+## まとめ
+1gあたりの単価ではボールドが最安ですが、洗浄力や香りの好みは商品ごとに評価が分かれる部分です。レビューまとめは収集後に追記します。
+
+## アフィリエイトリンクについて
+- **Amazon・楽天・Yahoo!**: すべて正式なアフィリエイトリンクです
+
+※本記事はAmazon・楽天・Yahoo!ショッピングのアフィリエイトプログラムの対象リンクを含みます。
