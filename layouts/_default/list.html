@@ -1,0 +1,50 @@
+{{/* Anatoleテーマの _default/list.html をサムネイル画像対応で上書き */}}
+{{ define "main" }}
+  <div
+    class="archive {{ with .Site.Params.doNotLoadAnimations }}
+      .
+    {{ else }}
+      animated fadeInDown
+    {{ end }}"
+  >
+    {{ range .Data.Pages.GroupByDate "2006" }}
+      <div class="archive__heading">{{ .Key }}</div>
+      {{ range .Pages }}
+        <ul class="archive__list">
+          <li class="archive__list-item archive__list-item--with-thumb">
+            {{ if .Params.thumbnail }}
+              <a href="{{ .RelPermalink }}" class="archive__list-thumb-link">
+                <img class="archive__list-thumb" src="{{ .Params.thumbnail }}" alt="{{ .Title }}" />
+              </a>
+            {{ end }}
+            <div class="archive__list-body">
+              {{ if (eq .Site.Params.disableArchiveTitleStyling true) }}
+                <a class="archive__list-title" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a>
+              {{ else }}
+                <a class="archive__list-title" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ upper .Title }}</a>
+              {{ end }}
+              {{ with .Params.description }}
+                <p class="archive__list-description">{{ . }}</p>
+              {{ end }}
+              <div class="archive__list-date">
+                {{ if isset .Site.Params "listdateformat" }}
+                  {{ if .Site.Params.localizedDates }}
+                    {{ time.Format .Site.Params.listDateFormat .Date }}
+                  {{ else }}
+                    {{ .Date.Format .Site.Params.listDateFormat }}
+                  {{ end }}
+                {{ else }}
+                  {{ if .Site.Params.localizedDates }}
+                    {{ time.Format "Jan 2" .Date }}
+                  {{ else }}
+                    {{ .Date.Format "Jan 2" }}
+                  {{ end }}
+                {{ end }}
+              </div>
+            </div>
+          </li>
+        </ul>
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}

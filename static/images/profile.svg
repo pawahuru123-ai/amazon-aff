@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#0d9488"/>
+  <g transform="translate(100,104)" fill="#ffffff">
+    <!-- 比較(天秤)アイコン -->
+    <rect x="-4" y="-54" width="8" height="70" rx="4"/>
+    <circle cx="0" cy="-58" r="8"/>
+    <path d="M -46 -30 L -4 -46 L 38 -30" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M -46 -30 a 20 20 0 0 0 40 0 Z" fill="#ffffff"/>
+    <path d="M 18 -30 a 20 20 0 0 0 40 0 Z" fill="#ffffff"/>
+    <rect x="-30" y="16" width="60" height="10" rx="5"/>
+  </g>
+</svg>

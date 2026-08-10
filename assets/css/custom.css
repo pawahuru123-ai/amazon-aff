@@ -1,0 +1,218 @@
+/* 暮らしの消耗品比較ラボ - カスタムテーマ
+   参考: template-party.comのビジネス向けテンプレートの配色感覚(アクセントカラー+カード型)を
+   比較記事向けにアレンジ。ベースはAnatoleテーマのまま、アクセントのみ上書きする。
+   実クラス名はブラウザで確認済み: 記事本文=.post__content、記事一覧=.archive__list-item */
+
+:root {
+  --labo-accent: #0d9488;       /* ティール(信頼感・清潔感) */
+  --labo-accent-dark: #0f766e;
+  --labo-price: #ea580c;        /* オレンジ(価格を目立たせる) */
+  --labo-price-bg: #fff7ed;
+  --labo-best: #16a34a;         /* 最安バッジ用グリーン */
+  --labo-card-bg: #ffffff;
+  --labo-card-border: #e5e7eb;
+}
+
+html.theme--dark {
+  --labo-accent: #2dd4bf;
+  --labo-accent-dark: #14b8a6;
+  --labo-price: #fb923c;
+  --labo-price-bg: #2a1a0f;
+  --labo-best: #4ade80;
+  --labo-card-bg: #1f2430;
+  --labo-card-border: #333a4a;
+}
+
+/* 見出しにアクセントカラー */
+.post__content h1 {
+  border-bottom: 4px solid var(--labo-accent);
+  padding-bottom: 0.4em;
+}
+.post__content h2 {
+  border-left: 6px solid var(--labo-accent);
+  padding-left: 0.6em;
+  margin-top: 2em;
+}
+.post__content h3 {
+  color: var(--labo-accent-dark);
+}
+
+/* 本文リンクをアクセントカラーに */
+.post__content a {
+  color: var(--labo-accent-dark);
+  font-weight: 600;
+}
+html.theme--dark .post__content a {
+  color: var(--labo-accent);
+}
+
+/* 比較表全体をカード風に */
+.post__content table {
+  border-collapse: separate !important;
+  border-spacing: 0;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--labo-card-border);
+  background: var(--labo-card-bg);
+}
+
+.post__content table thead th {
+  background: var(--labo-accent);
+  color: #ffffff;
+  padding: 0.9em 0.7em;
+  text-align: center;
+  font-weight: 700;
+}
+
+.post__content table td {
+  padding: 0.9em 0.7em;
+  vertical-align: middle;
+  border-top: 1px solid var(--labo-card-border);
+  text-align: center;
+}
+
+.post__content table tr:nth-child(even) td {
+  background: rgba(13, 148, 136, 0.04);
+}
+html.theme--dark .post__content table tr:nth-child(even) td {
+  background: rgba(45, 212, 191, 0.06);
+}
+
+.post__content table img {
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* 価格・単価の強調表示 */
+.post__content table strong {
+  color: var(--labo-price);
+  font-size: 1.05em;
+}
+
+/* 「購入リンク」のボタン風リンク(target=_blankの外部リンクのみ) */
+.post__content p a[target="_blank"] {
+  display: inline-block;
+  padding: 0.35em 1em;
+  border-radius: 999px;
+  background: var(--labo-accent);
+  color: #ffffff !important;
+  text-decoration: none;
+  margin: 0.15em 0.2em;
+  font-size: 0.92em;
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+.post__content p a[target="_blank"]:hover {
+  background: var(--labo-accent-dark);
+}
+
+/* 「▲ 比較表へ戻る」等のページ内アンカーはボタン化しない */
+.post__content p a[href^="#"] {
+  display: inline;
+  padding: 0;
+  background: none;
+  color: var(--labo-accent-dark) !important;
+  font-weight: 500;
+  font-size: 0.9em;
+}
+
+/* 記事一覧をカード風に(archive__list-item) */
+.archive__list-item {
+  border: 1px solid var(--labo-card-border);
+  border-radius: 12px;
+  padding: 1em 1.2em;
+  margin-bottom: 0.8em;
+  list-style: none;
+  transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+  background: var(--labo-card-bg);
+}
+.archive__list-item:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  border-color: var(--labo-accent);
+  transform: translateY(-2px);
+}
+.archive__list-title {
+  color: var(--labo-accent-dark);
+  font-weight: 700;
+  font-size: 1.05em;
+}
+html.theme--dark .archive__list-title {
+  color: var(--labo-accent);
+}
+.archive__heading {
+  color: var(--labo-accent);
+  border-bottom: 2px solid var(--labo-accent);
+  display: inline-block;
+  padding-bottom: 0.2em;
+}
+
+/* プロフィール画像にアクセントの縁取り */
+.author__avatar img,
+.profile-picture img,
+.sidebar__introduction-profileimage {
+  border: 3px solid var(--labo-accent);
+  border-radius: 50%;
+}
+
+/* 記事一覧のサムネイル付きカード */
+.archive__list-item--with-thumb {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  text-align: left;
+}
+.archive__list-thumb-link {
+  flex: 0 0 auto;
+}
+.archive__list-thumb {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid var(--labo-card-border);
+  padding: 4px;
+}
+.archive__list-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.archive__list-description {
+  margin: 0.3em 0;
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+/* サイドバーと本文を横並びではなく縦積みにする
+   (テーマはデスクトップ幅で.sidebarをposition:fixedにするため、
+   それも無効化しないと本文と重なって崩れる) */
+.wrapper {
+  flex-direction: column !important;
+}
+.wrapper__main,
+.wrapper__sidebar {
+  width: 100% !important;
+}
+.wrapper__sidebar {
+  padding: 1.5em 0 !important;
+  border-bottom: 2px solid var(--labo-card-border);
+  margin-bottom: 1em;
+}
+.sidebar {
+  position: static !important;
+  height: auto !important;
+  margin-top: 0 !important;
+  display: flex;
+  justify-content: center;
+  border-right: none !important;
+  border-left: none !important;
+}
+.sidebar__content {
+  max-width: 480px;
+  text-align: center;
+}
+.sidebar__introduction {
+  top: 0 !important;
+}

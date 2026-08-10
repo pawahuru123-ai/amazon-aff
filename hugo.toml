@@ -1,7 +1,7 @@
 baseURL = "https://hikaku.kkymax.com/"
 locale = "ja"
 DefaultContentLanguage = "ja"
-title = "暮らしの消耗品比較ラボ"       # 好きなサイト名に変更可
+title = "暮らしの比較ラボ"       # 好きなサイト名に変更可
 theme = "anatole"
 
 summarylength = 20
@@ -21,13 +21,42 @@ pygmentsCodefencesGuessSyntax = true
   category = "categories"
   tag = "tags"
 
+[[menu.main]]
+  name = "ホーム"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "記事一覧"
+  url = "/post/"
+  weight = 2
+
+[[menu.main]]
+  name = "ジャンルから探す"
+  identifier = "genre"
+  weight = 3
+
+[[menu.main]]
+  name = "日用品"
+  url = "/categories/日用品/"
+  parent = "genre"
+  weight = 1
+
+[[menu.main]]
+  name = "食品・飲料"
+  url = "/categories/食品・飲料/"
+  parent = "genre"
+  weight = 2
+
 [params]
-  title = "暮らしの消耗品比較ラボ"
+  title = "暮らしの比較ラボ"
   author = "管理人"
-  description = "日用品・消耗品をAmazon・楽天・Yahoo!ショッピングのレビューをもとに比較するブログ"
-  keywords = "Amazon,楽天,Yahoo,比較,レビュー,消耗品"
-  mainSections = ["post"]
+  description = "Amazon・楽天・Yahoo!ショッピングの実際のレビューをもとに、日用品からいろいろな商品まで比較するブログ"
+  keywords = "Amazon,楽天,Yahoo,比較,レビュー,日用品"
+  mainSections = [""]
+  profilePicture = "images/profile.svg"
   reversepagetitle = true
+  customCss = ["css/custom.css"]
   singleDateFormat = "2006年1月2日"
   indexDateFormat = "2006年1月2日"
   listDateFormat = "2006年1月2日"
