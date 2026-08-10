@@ -64,7 +64,7 @@ thumbnail: "https://tshop.r10s.jp/rakuten24/cabinet/028/405028.jpg?_ex=200x200"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0915NGD2J?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1200mL<br>¥1,259<br><strong>¥104.9</strong>/100ml</a></td>
   <td>取扱なし</td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Faj49016%2F" target="_blank" rel="nofollow sponsored noopener">6000mL(1200ml×5)<br>¥6,582<br><strong>¥109.7</strong>/100ml</a></td>
+  <td><a href="https://lohaco.yahoo.co.jp/store/h-lohaco/item/aj49016/" target="_blank" rel="noopener">6000mL(1200ml×5)<br>¥6,582<br><strong>¥109.7</strong>/100ml</a></td>
 </tr>
 <tr>
   <td>
@@ -133,7 +133,7 @@ thumbnail: "https://tshop.r10s.jp/rakuten24/cabinet/028/405028.jpg?_ex=200x200"
 
 <h3 id="iroka-flair">IROKA フレアフレグランス ネイキッドリリー 1200ml</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0915NGD2J?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Faj49016%2F" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0915NGD2J?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://lohaco.yahoo.co.jp/store/h-lohaco/item/aj49016/" target="_blank" rel="noopener">Yahoo!</a>
 
 良い点:
 - 甘すぎない爽やかな香り：上品で清潔感があり、香水のような系統の香りが好評です。
@@ -175,6 +175,7 @@ thumbnail: "https://tshop.r10s.jp/rakuten24/cabinet/028/405028.jpg?_ex=200x200"
 各商品のレビューを比較すると、香りや使用感の好みは商品ごとに評価が分かれる傾向があります。上記の「気になる点」「評価が割れている点」を踏まえて、ご自身の好みに近いものを選んでください。
 
 ## アフィリエイトリンクについて
-- **Amazon・楽天・Yahoo!**: すべて正式なアフィリエイトリンクです
+- **Amazon・楽天**: 正式なアフィリエイトリンクです
+- **Yahoo!(IROKA/LOHACO)**: アフィリエイトリンクの生成に不具合があったため、現在は通常リンク(アフィリエイトなし)にしています
 
-※本記事はAmazon・楽天・Yahoo!ショッピングのアフィリエイトプログラムの対象リンクを含みます。
+※本記事はAmazon・楽天のアフィリエイトプログラムの対象リンクを含みます。
