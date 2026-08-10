@@ -27,6 +27,12 @@ jobs:
         with:
           hugo-version: "0.164.0"
           extended: true
+      - name: Setup Node (for Dart Sass)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install Dart Sass
+        run: npm install -g sass-embedded
       - name: Build
         run: hugo --minify
       - name: Upload artifact
