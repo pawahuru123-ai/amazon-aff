@@ -1,4 +1,4 @@
-baseURL = "https://pawahuru123-ai.github.io/amazon-aff/"
+baseURL = "https://hikaku.kkymax.com/"
 locale = "ja"
 DefaultContentLanguage = "ja"
 title = "暮らしの消耗品比較ラボ"       # 好きなサイト名に変更可
@@ -24,8 +24,8 @@ pygmentsCodefencesGuessSyntax = true
 [params]
   title = "暮らしの消耗品比較ラボ"
   author = "管理人"
-  description = "日用品・消耗品のAmazonレビューを読み込んで比較するブログ"
-  keywords = "Amazon,比較,レビュー,消耗品"
+  description = "日用品・消耗品をAmazon・楽天・Yahoo!ショッピングのレビューをもとに比較するブログ"
+  keywords = "Amazon,楽天,Yahoo,比較,レビュー,消耗品"
   mainSections = ["post"]
   reversepagetitle = true
   singleDateFormat = "2006年1月2日"
