@@ -63,4 +63,4 @@ pygmentsCodefencesGuessSyntax = true
 
 [services]
   [services.googleAnalytics]
-    # ID = 'G-XXXXXXX'   # 導入したら設定
+    ID = 'G-GJSXKZEZKM'
