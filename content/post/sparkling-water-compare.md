@@ -6,6 +6,7 @@ description: "OZA SODA・ウィルキンソン・伊藤園の強炭酸水を、A
 tags: ["炭酸水", "日用品比較", "まとめ買い"]
 categories: ["食品・飲料"]
 thumbnail: "https://m.media-amazon.com/images/I/71rhgXAjcEL.jpg"
+images: ["https://m.media-amazon.com/images/I/71rhgXAjcEL.jpg"]
 ---
 # 強炭酸水の価格比較(1本=500mlあたり)
 
@@ -135,6 +136,31 @@ thumbnail: "https://m.media-amazon.com/images/I/71rhgXAjcEL.jpg"
 
 ## まとめ
 1本あたりの単価では楽天のOZA SODAが最安ですが、レビューを見ると3商品とも「炭酸が弱い/抜けている」という低評価が一定数ある点は共通しています。強い刺激を求める場合は個体差のリスクも踏まえて選んでください。
+
+## 他の比較記事もどうぞ
+
+<div style="display:flex;flex-wrap:wrap;gap:1em;margin:1em 0;">
+  <a href="/post/diaper-compare/" style="display:block;width:120px;text-decoration:none;color:inherit;">
+    <img src="https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-186,TopRight,0,0_SH20_.jpg" alt="紙おむつ比較" width="120" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">紙おむつ比較</span>
+  </a>
+  <a href="/post/fabric-softener-compare/" style="display:block;width:120px;text-decoration:none;color:inherit;">
+    <img src="https://tshop.r10s.jp/rakuten24/cabinet/028/405028.jpg?_ex=200x200" alt="柔軟剤比較" width="120" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">柔軟剤比較</span>
+  </a>
+  <a href="/post/laundry-detergent-compare/" style="display:block;width:120px;text-decoration:none;color:inherit;">
+    <img src="https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg" alt="洗濯洗剤比較" width="120" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">洗濯洗剤比較</span>
+  </a>
+  <a href="/post/trash-bag-compare/" style="display:block;width:120px;text-decoration:none;color:inherit;">
+    <img src="https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg" alt="ゴミ袋比較" width="120" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">ゴミ袋比較</span>
+  </a>
+  <a href="/post/water-filter-cartridge-compare/" style="display:block;width:120px;text-decoration:none;color:inherit;">
+    <img src="https://m.media-amazon.com/images/I/71LWJDmPZ6L.jpg" alt="浄水器カートリッジ比較" width="120" style="border-radius:10px;"><br>
+    <span style="font-size:0.85em;">浄水器カートリッジ比較</span>
+  </a>
+</div>
 
 ## アフィリエイトリンクについて
 - **Amazon・楽天・Yahoo!**: すべて正式なアフィリエイトリンクです
