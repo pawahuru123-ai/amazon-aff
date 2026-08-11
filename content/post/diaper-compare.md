@@ -46,7 +46,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0DDY69D3J?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">186枚(62枚×3)<br>¥4,932<br><strong>¥26.5</strong>/枚</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00unb17.o26mabc6.g00unb17.o26mb5ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomichi-store%2Faf42ne5ohzx76mvwsp2rdm7qsm%2F" target="_blank" rel="nofollow sponsored noopener">186枚(62枚×3)<br>¥6,800<br><strong>¥36.6</strong>/枚</a></td>
-  <td><a href="https://yahoo.jp/x3n-bJ" target="_blank" rel="nofollow sponsored noopener">156枚(52枚×3)<br>¥4,779<br><strong>¥30.6</strong>/枚</a></td>
+  <td><a href="https://yahoo.jp/x3n-bJ" target="_blank" rel="nofollow sponsored noopener noreferrer">156枚(52枚×3)<br>¥4,779<br><strong>¥30.6</strong>/枚</a></td>
 </tr>
 <tr>
   <td>
@@ -55,7 +55,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0CKTJ8C3H?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">192枚(64枚×3)<br>¥5,111<br><strong>¥26.6</strong>/枚</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00prke7.o26ma71d.g00prke7.o26mb87e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7175560%2F" target="_blank" rel="nofollow sponsored noopener">198枚(66枚×3)<br>¥6,180<br><strong>¥31.2</strong>/枚</a></td>
-  <td><a href="https://yahoo.jp/WAxx2oT" target="_blank" rel="nofollow sponsored noopener">198枚(66枚×3)<br>¥4,860<br><strong>¥24.5</strong>/枚</a></td>
+  <td><a href="https://yahoo.jp/WAxx2oT" target="_blank" rel="nofollow sponsored noopener noreferrer">198枚(66枚×3)<br>¥4,860<br><strong>¥24.5</strong>/枚</a></td>
 </tr>
 <tr>
   <td>
@@ -64,7 +64,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0CRKSS45T?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">216枚(54枚×4)<br>¥7,980<br><strong>¥36.9</strong>/枚</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00pzd47.o26ma97d.g00pzd47.o26mb269/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F405314%2F" target="_blank" rel="nofollow sponsored noopener">216枚(54枚×4)<br>¥8,272<br><strong>¥38.3</strong>/枚</a></td>
-  <td><a href="https://yahoo.jp/VLV8wi" target="_blank" rel="nofollow sponsored noopener">216枚(54枚×4)<br>¥7,480<br><strong>¥34.6</strong>/枚</a></td>
+  <td><a href="https://yahoo.jp/VLV8wi" target="_blank" rel="nofollow sponsored noopener noreferrer">216枚(54枚×4)<br>¥7,480<br><strong>¥34.6</strong>/枚</a></td>
 </tr>
 <tr>
   <td>
@@ -73,7 +73,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0BGXTCRQT?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">204枚(68枚×3)<br>¥6,762<br><strong>¥33.1</strong>/枚</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00q2157.o26madc5.g00q2157.o26mbe24/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funicharm%2F100652%2F" target="_blank" rel="nofollow sponsored noopener">156枚(52枚×3)<br>¥5,313<br><strong>¥34.1</strong>/枚</a></td>
-  <td><a href="https://yahoo.jp/q9BwwT" target="_blank" rel="nofollow sponsored noopener">156枚(52枚×3)<br>¥5,313<br><strong>¥34.1</strong>/枚</a></td>
+  <td><a href="https://yahoo.jp/q9BwwT" target="_blank" rel="nofollow sponsored noopener noreferrer">156枚(52枚×3)<br>¥5,313<br><strong>¥34.1</strong>/枚</a></td>
 </tr>
 </tbody>
 </table>
@@ -88,7 +88,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 <h3 id="merries">メリーズ パンツMサイズ ずっと肌さらエアスルー(6~11kg)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0DDY69D3J?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00unb17.o26mabc6.g00unb17.o26mb5ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomichi-store%2Faf42ne5ohzx76mvwsp2rdm7qsm%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/x3n-bJ" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0DDY69D3J?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00unb17.o26mabc6.g00unb17.o26mb5ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomichi-store%2Faf42ne5ohzx76mvwsp2rdm7qsm%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/x3n-bJ" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
 良い点:
 - 漏れにくい設計で安心して使用できる
@@ -106,7 +106,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 <h3 id="goon">グーン ぐんぐん吸収パンツ Mサイズ(6~12kg)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CKTJ8C3H?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00prke7.o26ma71d.g00prke7.o26mb87e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7175560%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/WAxx2oT" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CKTJ8C3H?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00prke7.o26ma71d.g00prke7.o26mb87e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7175560%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/WAxx2oT" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
 良い点:
 - 吸収力が高く、夜間使用でも漏れることなく安心して眠れる
@@ -127,7 +127,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 <h3 id="pampers">パンパース パンツMサイズ 通気性プラス(5~12kg)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CRKSS45T?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00pzd47.o26ma97d.g00pzd47.o26mb269/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F405314%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/VLV8wi" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CRKSS45T?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00pzd47.o26ma97d.g00pzd47.o26mb269/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F405314%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/VLV8wi" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
 良い点:
 - 夜間の背中漏れを防ぐ設計(V字ポケットや吸収パッド)が好評
@@ -148,7 +148,7 @@ thumbnail: "https://m.media-amazon.com/images/I/61VzU10KxfL._AC_SX522_PIbundle-1
 
 <h3 id="moony">ムーニーマン マシュマロ肌ごこち Mたっち(6~12kg)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0BGXTCRQT?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00q2157.o26madc5.g00q2157.o26mbe24/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funicharm%2F100652%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/q9BwwT" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0BGXTCRQT?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00q2157.o26madc5.g00q2157.o26mbe24/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funicharm%2F100652%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/q9BwwT" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
 良い点:
 - 漏れやかぶれの心配が減り、ストレスが軽減されたという声がある
