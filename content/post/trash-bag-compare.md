@@ -54,7 +54,7 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0GS8WQ7M5?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥1,147<br><strong>¥11.47</strong>/枚</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00sou37.o26ma15f.g00sou37.o26mb679/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyusetsupro%2F1457000877%2F" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥979<br><strong>¥9.79</strong>/枚</a></td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F5640742.html" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥1,194<br><strong>¥11.94</strong>/枚</a></td>
+  <td><a href="https://store.shopping.yahoo.co.jp/tanomail/5640742.html" target="_blank" rel="noopener">100枚<br>¥1,194<br><strong>¥11.94</strong>/枚</a></td>
 </tr>
 <tr>
   <td>
@@ -63,7 +63,7 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B098S853MN?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥1,758<br><strong>¥17.58</strong>/枚</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00qq8t7.o26ma55a.g00qq8t7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2Frs0476%2F" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥1,529<br><strong>¥15.29</strong>/枚</a></td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foasiszakkaten%2F20251016164606-00300.html" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥2,497<br><strong>¥24.97</strong>/枚</a></td>
+  <td><a href="https://store.shopping.yahoo.co.jp/oasiszakkaten/20251016164606-00300.html" target="_blank" rel="noopener">100枚<br>¥2,497<br><strong>¥24.97</strong>/枚</a></td>
 </tr>
 <tr>
   <td>
@@ -72,7 +72,7 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B094HPZNMJ?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥3,114<br><strong>¥31.14</strong>/枚</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00t06n7.o26ma903.g00t06n7.o26mbdff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodern-pro%2F4902393206433%2F" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥2,480<br><strong>¥24.80</strong>/枚</a></td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F0622936.html" target="_blank" rel="nofollow sponsored noopener">100枚<br>¥2,219<br><strong>¥22.19</strong>/枚</a></td>
+  <td><a href="https://store.shopping.yahoo.co.jp/tanomail/0622936.html" target="_blank" rel="noopener">100枚<br>¥2,219<br><strong>¥22.19</strong>/枚</a></td>
 </tr>
 </tbody>
 </table>
@@ -107,7 +107,7 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 <h3 id="sanipak">サニパック RP10(0.012mm・省資源BOX)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GS8WQ7M5?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00sou37.o26ma15f.g00sou37.o26mb679/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyusetsupro%2F1457000877%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F5640742.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GS8WQ7M5?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00sou37.o26ma15f.g00sou37.o26mb679/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyusetsupro%2F1457000877%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/tanomail/5640742.html" target="_blank" rel="noopener">Yahoo!</a>
 
 現時点でAmazonにレビューが投稿されていない商品でした(執筆時点でレビュー0件)。レビューが集まり次第、追記します。
 
@@ -115,7 +115,7 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 <h3 id="ordiy">オルディ SOFTBOX(1枚ずつ取り出せるBOXタイプ)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B098S853MN?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00qq8t7.o26ma55a.g00qq8t7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2Frs0476%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foasiszakkaten%2F20251016164606-00300.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B098S853MN?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00qq8t7.o26ma55a.g00qq8t7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2Frs0476%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/oasiszakkaten/20251016164606-00300.html" target="_blank" rel="noopener">Yahoo!</a>
 
 良い点:
 - 100枚の袋が取り出しやすく、紙の箱に収まっている
@@ -130,7 +130,7 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 <h3 id="forta">フォルタ F-4C(0.03mm・厚手)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B094HPZNMJ?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00t06n7.o26ma903.g00t06n7.o26mbdff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodern-pro%2F4902393206433%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F0622936.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B094HPZNMJ?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00t06n7.o26ma903.g00t06n7.o26mbdff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodern-pro%2F4902393206433%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/tanomail/0622936.html" target="_blank" rel="noopener">Yahoo!</a>
 
 良い点:
 - 厚さ0.03mmの素材で破れにくい
@@ -154,6 +154,6 @@ thumbnail: "https://m.media-amazon.com/images/I/41XPUw-dU1L._AC_SX466_.jpg"
 
 ## アフィリエイトリンクについて
 - **Amazon・楽天**: 正式なアフィリエイトリンクです
-- **Yahoo!**: 正式なアフィリエイトリンクです(ジャパックスKT104のみ取扱リンクなし)
+- **Yahoo!**: アフィリエイトリンクの生成に不具合があったため、現在は通常リンク(アフィリエイトなし)にしています(ジャパックスKT104のみ取扱リンクなし)
 
-※本記事はAmazon・楽天・Yahoo!ショッピングのアフィリエイトプログラムの対象リンクを含みます。
+※本記事はAmazon・楽天のアフィリエイトプログラムの対象リンクを含みます。

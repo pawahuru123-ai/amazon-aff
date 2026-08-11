@@ -45,7 +45,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0DV5FCVYV?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">2210g<br>¥1,650<br><strong>¥0.75</strong>/g</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00u5ny7.o26mae4c.g00u5ny7.o26mb425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnrfonline%2Fnrf0df3e6ba17%2F" target="_blank" rel="nofollow sponsored noopener">2210g<br>¥2,422<br><strong>¥1.10</strong>/g</a></td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003105.html" target="_blank" rel="nofollow sponsored noopener">2210g×4袋<br>¥6,480<br><strong>¥0.73</strong>/g</a></td>
+  <td><a href="https://store.shopping.yahoo.co.jp/shop-ypp/3799-003105.html" target="_blank" rel="noopener">2210g×4袋<br>¥6,480<br><strong>¥0.73</strong>/g</a></td>
 </tr>
 <tr>
   <td>
@@ -54,7 +54,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0GM6JC7G8?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">2300g<br>¥2,533<br><strong>¥1.10</strong>/g</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301466211%2F" target="_blank" rel="nofollow sponsored noopener">2300g<br>¥2,495<br><strong>¥1.08</strong>/g</a></td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonigirisyouten%2Fyhs-4901301466235-set01.html" target="_blank" rel="nofollow sponsored noopener">2300g(ドラム式専用)<br>¥2,980<br><strong>¥1.30</strong>/g</a></td>
+  <td><a href="https://store.shopping.yahoo.co.jp/onigirisyouten/yhs-4901301466235-set01.html" target="_blank" rel="noopener">2300g(ドラム式専用)<br>¥2,980<br><strong>¥1.30</strong>/g</a></td>
 </tr>
 <tr>
   <td>
@@ -63,7 +63,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0CBB3P48C?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1730g<br>¥1,388<br><strong>¥0.80</strong>/g</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00uluj7.o26ma308.g00uluj7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flgo-2023%2F4903301351054%2F" target="_blank" rel="nofollow sponsored noopener">1730g<br>¥2,180<br><strong>¥1.26</strong>/g</a></td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fduomitt%2Fduomittx26k-jj1-j8k.html" target="_blank" rel="nofollow sponsored noopener">1730g<br>¥1,943<br><strong>¥1.12</strong>/g</a></td>
+  <td><a href="https://store.shopping.yahoo.co.jp/duomitt/duomittx26k-jj1-j8k.html" target="_blank" rel="noopener">1730g<br>¥1,943<br><strong>¥1.12</strong>/g</a></td>
 </tr>
 <tr>
   <td>
@@ -72,7 +72,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0F1FPSJ5X?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1950g<br>¥1,290<br><strong>¥0.66</strong>/g</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00tzkt7.o26mac3f.g00tzkt7.o26mb5b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaccama%2F2417-003784%2F" target="_blank" rel="nofollow sponsored noopener">1950g<br>¥1,600<br><strong>¥0.82</strong>/g</a></td>
-  <td><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003243.html" target="_blank" rel="nofollow sponsored noopener">1950g×6袋<br>¥7,980<br><strong>¥0.68</strong>/g</a></td>
+  <td><a href="https://store.shopping.yahoo.co.jp/shop-ypp/3799-003243.html" target="_blank" rel="noopener">1950g×6袋<br>¥7,980<br><strong>¥0.68</strong>/g</a></td>
 </tr>
 </tbody>
 </table>
@@ -87,7 +87,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
 
 <h3 id="ariel">アリエール 液体 部屋干し&amp;スポーツ 2210g</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0DV5FCVYV?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00u5ny7.o26mae4c.g00u5ny7.o26mb425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnrfonline%2Fnrf0df3e6ba17%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003105.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0DV5FCVYV?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00u5ny7.o26mae4c.g00u5ny7.o26mb425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnrfonline%2Fnrf0df3e6ba17%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/shop-ypp/3799-003105.html" target="_blank" rel="noopener">Yahoo!</a>
 
 良い点:
 - 部屋干しでも嫌なニオイが残りにくい
@@ -109,7 +109,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
 
 <h3 id="attack">アタックZERO 部屋干し 2300g</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GM6JC7G8?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301466211%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonigirisyouten%2Fyhs-4901301466235-set01.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GM6JC7G8?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301466211%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/onigirisyouten/yhs-4901301466235-set01.html" target="_blank" rel="noopener">Yahoo!</a>
 
 良い点:
 - 大容量の詰め替え用で長期間使用できる
@@ -127,7 +127,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
 
 <h3 id="nanox">NANOX one プロ 1730g</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CBB3P48C?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uluj7.o26ma308.g00uluj7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flgo-2023%2F4903301351054%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fduomitt%2Fduomittx26k-jj1-j8k.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CBB3P48C?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uluj7.o26ma308.g00uluj7.o26mb421/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flgo-2023%2F4903301351054%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/duomitt/duomittx26k-jj1-j8k.html" target="_blank" rel="noopener">Yahoo!</a>
 
 良い点:
 - 汚れ落ちが良く、しつこい汚れや蓄積したニオイも落とせる
@@ -149,7 +149,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
 
 <h3 id="bold">ボールド フレッシュサボン 1950g</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0F1FPSJ5X?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00tzkt7.o26mac3f.g00tzkt7.o26mb5b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaccama%2F2417-003784%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3778138&pid=892676657&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-003243.html" target="_blank" rel="nofollow sponsored noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0F1FPSJ5X?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00tzkt7.o26mac3f.g00tzkt7.o26mb5b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaccama%2F2417-003784%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/shop-ypp/3799-003243.html" target="_blank" rel="noopener">Yahoo!</a>
 
 良い点:
 - 香りがよく、爽やかな香りが好評
@@ -172,6 +172,7 @@ thumbnail: "https://m.media-amazon.com/images/I/81tMEitCt1L._AC_SX522_.jpg"
 1gあたりの単価ではボールドが最安ですが、レビューを見ると香りの好みや配送時の品質管理に関する指摘が商品ごとにありました。洗浄力自体はどの商品も高評価が多く、香りや使用感の好みで選ぶのがよさそうです。
 
 ## アフィリエイトリンクについて
-- **Amazon・楽天・Yahoo!**: すべて正式なアフィリエイトリンクです
+- **Amazon・楽天**: 正式なアフィリエイトリンクです
+- **Yahoo!**: アフィリエイトリンクの生成に不具合があったため、現在は通常リンク(アフィリエイトなし)にしています
 
-※本記事はAmazon・楽天・Yahoo!ショッピングのアフィリエイトプログラムの対象リンクを含みます。
+※本記事はAmazon・楽天のアフィリエイトプログラムの対象リンクを含みます。
