@@ -1,7 +1,7 @@
 ---
 title: "猫砂比較｜Amazon・楽天・Yahoo!の実勢価格まとめ(1Lあたり)"
 date: 2026-08-11T02:05:00+09:00
-draft: true
+draft: false
 description: "デオトイレ・常陸化工FineCat・アイリスオーヤマの猫砂を、Amazon・楽天・Yahoo!で1Lあたり単価で比較"
 tags: ["猫砂", "日用品比較", "ペット用品", "まとめ買い"]
 categories: ["日用品"]
@@ -43,7 +43,7 @@ images: ["https://m.media-amazon.com/images/I/81Hmgqrn7VL.jpg"]
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0BFZVFZP6?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">18L(4.5L×4袋)<br>¥7,248<br><strong>¥402.7</strong>/L</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00uswh7.o26ma84a.g00uswh7.o26mb68e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsorafude%2Fb0bfzvfzp6%2F" target="_blank" rel="nofollow sponsored noopener">18L<br>¥9,492<br><strong>¥527.3</strong>/L</a></td>
-  <td><a href="https://store.shopping.yahoo.co.jp/kuraorishop1/ub44bedcd8ce.html" target="_blank" rel="noopener">18L<br>¥8,382<br><strong>¥465.7</strong>/L</a></td>
+  <td><a href="https://yahoo.jp/rVuo-o" target="_blank" rel="nofollow sponsored noopener noreferrer">18L<br>¥8,382<br><strong>¥465.7</strong>/L</a></td>
 </tr>
 <tr>
   <td>
@@ -52,7 +52,7 @@ images: ["https://m.media-amazon.com/images/I/81Hmgqrn7VL.jpg"]
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B01DDHD0XA?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">6L<br>¥599<br><strong>¥99.8</strong>/L</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00uwgf7.o26ma9d7.g00uwgf7.o26mb37e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyr2026%2Fgr-e9ugg4g93y%2F" target="_blank" rel="nofollow sponsored noopener">6L<br>¥1,119<br><strong>¥186.5</strong>/L</a></td>
-  <td><a href="https://store.shopping.yahoo.co.jp/bonnenuit/fbmu388ffb5c44.html" target="_blank" rel="noopener">6L<br>¥811<br><strong>¥135.2</strong>/L</a></td>
+  <td><a href="https://yahoo.jp/R7PBgb" target="_blank" rel="nofollow sponsored noopener noreferrer">6L<br>¥811<br><strong>¥135.2</strong>/L</a></td>
 </tr>
 <tr>
   <td>
@@ -76,17 +76,41 @@ images: ["https://m.media-amazon.com/images/I/81Hmgqrn7VL.jpg"]
 
 <h3 id="deotoilet">デオトイレ 消臭・抗菌サンド 18L(4.5L×4袋)</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0BFZVFZP6?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uswh7.o26ma84a.g00uswh7.o26mb68e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsorafude%2Fb0bfzvfzp6%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/kuraorishop1/ub44bedcd8ce.html" target="_blank" rel="noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0BFZVFZP6?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uswh7.o26ma84a.g00uswh7.o26mb68e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsorafude%2Fb0bfzvfzp6%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/rVuo-o" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
-レビューは収集中です。下記の購入リンクから商品ページの実際のレビューをご確認ください。
+良い点:
+- 消臭力が高い：部屋に置いても不快な臭いを感じにくいという声が多い
+- 手入れが楽：大粒の砂で猫の足に挟まりにくく、飛び散りも少ない
+- 保管しやすい：18Lの大容量パッケージで頻繁な買い替えが不要
+- 猫への抵抗感がない：多くの猫がすぐに慣れて使用できる
+
+気になる点:
+- 保管スペースが必要：大容量パッケージのぶんスペースの確保が必要
+- 初期使用時の戸惑い：猫が最初は大粒の砂に戸惑うことがあるが、慣れれば問題ないという声が多い
+- 配送時の破損：袋が破れて中身がこぼれ出していたという報告がある
+
+評価が割れている点:
+- 配送時の状態について。星5では高評価な一方、星1では配送中に袋が破れていたという不満がある
 
 [▲ 比較表へ戻る](#比較表1lあたりの単価で比較)
 
 <h3 id="finecat">常陸化工 FineCat 固まる紙製猫砂 ファインブルー 6L</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B01DDHD0XA?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uwgf7.o26ma9d7.g00uwgf7.o26mb37e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyr2026%2Fgr-e9ugg4g93y%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/bonnenuit/fbmu388ffb5c44.html" target="_blank" rel="noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B01DDHD0XA?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uwgf7.o26ma9d7.g00uwgf7.o26mb37e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyr2026%2Fgr-e9ugg4g93y%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/R7PBgb" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
-レビューは収集中です。下記の購入リンクから商品ページの実際のレビューをご確認ください。
+良い点:
+- ちゃんとおしっこが固まりになってくれる
+- 紙製なので軽量で、捨てる際に重くならない
+- 消臭効果が高いと感じるユーザーもいる
+- 香料がついていないので、香りに敏感なユーザーにも好評
+
+気になる点:
+- 尿がない部分まで巻き込まないと捨てられず、無駄が出るという意見がある
+- 軽量ゆえに飛び散りやすく、掃除が面倒と感じるユーザーもいる
+- トイレのすのこ部分に固まりが付着し、掃除が大変になることがある
+
+評価が割れている点:
+- 消臭効果について。高評価の声がある一方、猫独特のおしっこ臭が気になるという意見もある
 
 [▲ 比較表へ戻る](#比較表1lあたりの単価で比較)
 
@@ -94,12 +118,23 @@ images: ["https://m.media-amazon.com/images/I/81Hmgqrn7VL.jpg"]
 
 **購入リンク:** <a href="https://www.amazon.co.jp/dp/B0DQ17MKVK?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uq9u7.o26ma788.g00uq9u7.o26mb819/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton26a346f749f9%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a>(Yahoo!は取扱なし)
 
-レビューは収集中です。下記の購入リンクから商品ページの実際のレビューをご確認ください。
+良い点:
+- 尿の臭いが気にならない
+- トイレに流せるため、清掃が容易
+- 猫砂がすぐに固まるので、部屋を汚さない
+- 軽量で交換が楽
+
+気になる点:
+- 粉塵が多い
+- 注文した数量が届かない場合がある
+
+評価が割れている点:
+- においの対応力と粉塵の多さについて評価が分かれている
 
 [▲ 比較表へ戻る](#比較表1lあたりの単価で比較)
 
 ## まとめ
-1Lあたりの単価ではアイリスオーヤマ(紙製・木粉入り)が最安ですが、鉱物タイプ(デオトイレ)は消臭力重視の定番として根強い人気があります。紙製は軽くて処理がしやすい一方、鉱物タイプは凝固力が高いなど、素材ごとの特徴もあるため好みに応じて選んでください。レビューは収集中のため、随時追記予定です。
+1Lあたりの単価ではアイリスオーヤマ(紙製・木粉入り)が最安ですが、鉱物タイプ(デオトイレ)は消臭力重視の定番として根強い人気があります。紙製は軽くて処理がしやすい反面、飛び散りやすさや粉塵を気にする声もあり、鉱物タイプはしっかり固まる一方で保管スペースを取るなど、素材ごとの特徴があるため好みに応じて選んでください。
 
 ## 他の比較記事もどうぞ
 
@@ -128,6 +163,6 @@ images: ["https://m.media-amazon.com/images/I/81Hmgqrn7VL.jpg"]
 
 ## アフィリエイトリンクについて
 - **Amazon・楽天**: 正式なアフィリエイトリンクです
-- **Yahoo!**: 現在は通常リンクです(正式なアフィリエイトリンクは取得・反映予定)
+- **Yahoo!**: デオトイレ・常陸化工FineCatは正式なアフィリエイトリンクです(アイリスオーヤマはYahoo!に取扱がないため掲載していません)
 
 ※本記事はAmazon・楽天・Yahoo!ショッピングのアフィリエイトプログラムの対象リンクを含みます。

@@ -1,7 +1,7 @@
 ---
 title: "食器用洗剤(詰め替え)比較｜Amazon・楽天・Yahoo!の実勢価格まとめ"
 date: 2026-08-11T02:00:00+09:00
-draft: true
+draft: false
 description: "キュキュット・ジョイ・ヤシノミ洗剤の詰め替えを、Amazon・楽天・Yahoo!で100mlあたり単価で比較"
 tags: ["食器用洗剤", "日用品比較", "詰め替え", "キッチン用品"]
 categories: ["日用品"]
@@ -43,7 +43,7 @@ images: ["https://m.media-amazon.com/images/I/61XDRX9ppqL.jpg"]
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0CG5JNV2N?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1380ml<br>¥733<br><strong>¥53.1</strong>/100ml</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301418500%2F" target="_blank" rel="nofollow sponsored noopener">1250ml(ジャンボサイズ)<br>¥720<br><strong>¥57.6</strong>/100ml</a></td>
-  <td><a href="https://store.shopping.yahoo.co.jp/sundrugec/4901301452580.html" target="_blank" rel="noopener">800g<br>¥828<br><strong>¥103.5</strong>/100g</a></td>
+  <td><a href="https://yahoo.jp/YFZsLh" target="_blank" rel="nofollow sponsored noopener noreferrer">800g<br>¥828<br><strong>¥103.5</strong>/100g</a></td>
 </tr>
 <tr>
   <td>
@@ -52,7 +52,7 @@ images: ["https://m.media-amazon.com/images/I/61XDRX9ppqL.jpg"]
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0GL1N1H78?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1620mL<br>¥1,080<br><strong>¥66.7</strong>/100ml</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00uov67.o26ma926.g00uov67.o26mbbc6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopypp22%2F20260530-588-1%2F" target="_blank" rel="nofollow sponsored noopener">1620mL<br>¥1,180<br><strong>¥72.8</strong>/100ml</a></td>
-  <td><a href="https://store.shopping.yahoo.co.jp/bakuyasuearth/4987176287038.html" target="_blank" rel="noopener">1620mL<br>¥1,000<br><strong>¥61.7</strong>/100ml</a></td>
+  <td><a href="https://yahoo.jp/zsMMEZ" target="_blank" rel="nofollow sponsored noopener noreferrer">1620mL<br>¥1,000<br><strong>¥61.7</strong>/100ml</a></td>
 </tr>
 <tr>
   <td>
@@ -61,7 +61,7 @@ images: ["https://m.media-amazon.com/images/I/61XDRX9ppqL.jpg"]
   </td>
   <td><a href="https://www.amazon.co.jp/dp/B0GNMKFKFF?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">1000mL(最小注文2個)<br>¥466<br><strong>¥46.6</strong>/100ml</a></td>
   <td><a href="https://hb.afl.rakuten.co.jp/hgc/g00qsft7.o26mabdb.g00qsft7.o26mbccb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F41749302%2F" target="_blank" rel="nofollow sponsored noopener">1000mL<br>¥497<br><strong>¥49.7</strong>/100ml</a></td>
-  <td><a href="https://store.shopping.yahoo.co.jp/joshin/4973512309304-73-30002002.html" target="_blank" rel="noopener">1000mL<br>¥530<br><strong>¥53.0</strong>/100ml</a></td>
+  <td><a href="https://yahoo.jp/Y26chG" target="_blank" rel="nofollow sponsored noopener noreferrer">1000mL<br>¥530<br><strong>¥53.0</strong>/100ml</a></td>
 </tr>
 </tbody>
 </table>
@@ -76,30 +76,63 @@ images: ["https://m.media-amazon.com/images/I/61XDRX9ppqL.jpg"]
 
 <h3 id="kyukyutto">キュキュット 大容量 オレンジの香り 詰替え用</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CG5JNV2N?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301418500%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/sundrugec/4901301452580.html" target="_blank" rel="noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0CG5JNV2N?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00ugyn7.o26macb1.g00ugyn7.o26mb82b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301418500%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/YFZsLh" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
-レビューは収集中です。下記の購入リンクから商品ページの実際のレビューをご確認ください。
+良い点:
+- 洗浄力が高い：特に油汚れやギトギトしたプラスチック容器の汚れを一度洗いで落とせる
+- 泡切れが良い：水で流すとサッと泡が消えて、すすぎ時間が短縮できる
+- コスパが良い：大容量でありながら価格も手頃
+- 良い香り：オレンジの爽やかな香りがシンク周りを清潔感のある空間にする
+
+気になる点:
+- 容器の口が広すぎる：詰め替え時にこぼれやすいという問題がある
+- 配送時の状態：ボトルがボコボコになって届くことがある
+- 匂いが強い：オレンジの香りが強く、収納時には気分を悪くする可能性がある
+- 液体の粘度：サラサラしているため、油汚れには効果的でないというレビューもある
+
+評価が割れている点:
+- 泡切れと洗浄力について。高評価では洗浄力や泡切れの良さを挙げている一方、低評価では液体の粘度や薄いと感じる点がある
 
 [▲ 比較表へ戻る](#比較表100mlあたりの単価で比較)
 
 <h3 id="joy">ジョイ W除菌 さわやか微香 詰め替え 1620mL</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GL1N1H78?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uov67.o26ma926.g00uov67.o26mbbc6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopypp22%2F20260530-588-1%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/bakuyasuearth/4987176287038.html" target="_blank" rel="noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GL1N1H78?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00uov67.o26ma926.g00uov67.o26mbbc6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopypp22%2F20260530-588-1%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/zsMMEZ" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
-レビューは収集中です。下記の購入リンクから商品ページの実際のレビューをご確認ください。
+良い点:
+- 大容量であるため、頻繁に買い足す必要がない
+- 泡立ちが良く、少量でも十分な洗浄力がある
+- 詰め替えの手間が少なく、コストパフォーマンスが高いと評価されている
+- シトラスレモンや微香などの爽やかな香りが好評
+
+気になる点:
+- 特になし
+
+評価が割れている点:
+- 香りについて。高評価では香りが爽やかで気分を良くするという意見がある一方、低評価では香りがキツすぎる、または匂いが残るといった不満が出されている
 
 [▲ 比較表へ戻る](#比較表100mlあたりの単価で比較)
 
 <h3 id="yashinomi">サラヤ ヤシノミ洗剤 野菜・食器用 詰替用</h3>
 
-**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GNMKFKFF?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00qsft7.o26mabdb.g00qsft7.o26mbccb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F41749302%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://store.shopping.yahoo.co.jp/joshin/4973512309304-73-30002002.html" target="_blank" rel="noopener">Yahoo!</a>
+**購入リンク:** <a href="https://www.amazon.co.jp/dp/B0GNMKFKFF?tag=hikakulabo06-22" target="_blank" rel="nofollow sponsored noopener">Amazon</a> ｜ <a href="https://hb.afl.rakuten.co.jp/hgc/g00qsft7.o26mabdb.g00qsft7.o26mbccb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F41749302%2F" target="_blank" rel="nofollow sponsored noopener">楽天</a> ｜ <a href="https://yahoo.jp/Y26chG" target="_blank" rel="nofollow sponsored noopener noreferrer">Yahoo!</a>
 
-レビューは収集中です。下記の購入リンクから商品ページの実際のレビューをご確認ください。
+良い点:
+- 手肌や環境に優しい
+- 汚れを落とす効果がある(特に野菜のアブラムシ駆除用としても)
+- 手荒れが軽減される
+- 安全性が高い
+
+気になる点:
+- 特になし
+
+評価が割れている点:
+- 汚れ落ちの効果について。星5のレビューでは一般的な汚れ落としとしての効果が評価されている一方、星1のレビューでは油汚れに対する不満がある
 
 [▲ 比較表へ戻る](#比較表100mlあたりの単価で比較)
 
 ## まとめ
-100mlあたりの単価ではヤシノミ洗剤(Amazon)が最安ですが、詰め替えパックの内容量はモールによって異なるため、購入時は必ず内容量を確認してください。レビューは収集中のため、随時追記予定です。
+100mlあたりの単価ではヤシノミ洗剤(Amazon)が最安ですが、詰め替えパックの内容量はモールによって異なるため、購入時は必ず内容量を確認してください。レビューを見ると、キュキュットは洗浄力と泡切れの良さ、ジョイは大容量・コスパの良さ、ヤシノミ洗剤は手肌や環境への優しさが評価されており、価格だけでなく好みに合わせて選ぶのがおすすめです。
 
 ## 他の比較記事もどうぞ
 
@@ -132,6 +165,6 @@ images: ["https://m.media-amazon.com/images/I/61XDRX9ppqL.jpg"]
 
 ## アフィリエイトリンクについて
 - **Amazon・楽天**: 正式なアフィリエイトリンクです
-- **Yahoo!**: 現在は通常リンクです(正式なアフィリエイトリンクは取得・反映予定)
+- **Amazon・楽天・Yahoo!**: すべて正式なアフィリエイトリンクです
 
 ※本記事はAmazon・楽天・Yahoo!ショッピングのアフィリエイトプログラムの対象リンクを含みます。
