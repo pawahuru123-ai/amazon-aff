@@ -1,50 +1,61 @@
-{{/* Anatoleテーマの _default/list.html をサムネイル画像対応で上書き */}}
+{{/* Anatoleテーマの _default/list.html を上書き。
+     Amazon商品一覧風のカードグリッドで、
+     - 記事数が多いセクション(/post/ など、mainSectionsに含まれる一覧)ではジャンル別グルーピング
+     - それ以外(カテゴリページ等)は更新日順のフラットなグリッド
+     をそれぞれ表示する。実クラス名はブラウザで確認しながら追加(.labo-shelf 等は新規)。 */}}
 {{ define "main" }}
+  {{/* categoriesはfront matterで配列(例: ["日用品"])のため、GroupByParamでは配列ごと1個の
+       キーとして扱われ意図通りに分かれない。taxonomy(.Site.Taxonomies.categories)を使うと
+       ジャンル名ごとに正しく引ける。2種類以上のジャンルがあるページ(=/post/のような一覧トップ)
+       でのみジャンル別の棚分けをし、1種類しかない(カテゴリページ等)場合は見出しの二重表示を
+       避けるためフラット表示にする。 */}}
+  {{ $genres := .Site.Taxonomies.categories }}
+  {{/* カテゴリ・タグの絞り込み後ページ(taxonomy term)では既に1ジャンルに絞られているので、
+       サイト全体のジャンル数(len $genres)ではなく .Kind で判定し、素の一覧(section/home)
+       の時だけジャンル別棚分けをする */}}
+  {{ $showByGenre := and (gt (len $genres) 1) (in (slice "section" "home") .Kind) }}
   <div
-    class="archive {{ with .Site.Params.doNotLoadAnimations }}
+    class="archive labo-archive {{ with .Site.Params.doNotLoadAnimations }}
       .
     {{ else }}
       animated fadeInDown
     {{ end }}"
   >
-    {{ range .Data.Pages.GroupByDate "2006" }}
-      <div class="archive__heading">{{ .Key }}</div>
-      {{ range .Pages }}
-        <ul class="archive__list">
-          <li class="archive__list-item archive__list-item--with-thumb">
-            {{ if .Params.thumbnail }}
-              <a href="{{ .RelPermalink }}" class="archive__list-thumb-link">
-                <img class="archive__list-thumb" src="{{ .Params.thumbnail }}" alt="{{ .Title }}" />
-              </a>
+    {{ if $showByGenre }}
+      {{/* 最新の更新(全ジャンル横断、日付降順で最大8件) */}}
+      <div class="labo-shelf">
+        <h2 class="labo-shelf__heading">🆕 最新の更新</h2>
+        <div class="labo-shelf__grid">
+          {{ range first 8 (.Data.Pages.ByDate.Reverse) }}
+            {{ partial "labo-card.html" . }}
+          {{ end }}
+        </div>
+      </div>
+
+      {{/* ジャンル別(カテゴリ別)に棚分け。各ジャンル内は更新日降順 */}}
+      {{ range $name, $weightedPages := $genres }}
+        <div class="labo-shelf">
+          <h2 class="labo-shelf__heading">
+            📂 {{ $name }}
+            <a class="labo-shelf__more" href="/categories/{{ $name | urlize }}/">すべて見る &rarr;</a>
+          </h2>
+          <div class="labo-shelf__grid">
+            {{ range ($weightedPages.Pages.ByDate.Reverse) }}
+              {{ partial "labo-card.html" . }}
             {{ end }}
-            <div class="archive__list-body">
-              {{ if (eq .Site.Params.disableArchiveTitleStyling true) }}
-                <a class="archive__list-title" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ .Title }}</a>
-              {{ else }}
-                <a class="archive__list-title" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ upper .Title }}</a>
-              {{ end }}
-              {{ with .Params.description }}
-                <p class="archive__list-description">{{ . }}</p>
-              {{ end }}
-              <div class="archive__list-date">
-                {{ if isset .Site.Params "listdateformat" }}
-                  {{ if .Site.Params.localizedDates }}
-                    {{ time.Format .Site.Params.listDateFormat .Date }}
-                  {{ else }}
-                    {{ .Date.Format .Site.Params.listDateFormat }}
-                  {{ end }}
-                {{ else }}
-                  {{ if .Site.Params.localizedDates }}
-                    {{ time.Format "Jan 2" .Date }}
-                  {{ else }}
-                    {{ .Date.Format "Jan 2" }}
-                  {{ end }}
-                {{ end }}
-              </div>
-            </div>
-          </li>
-        </ul>
+          </div>
+        </div>
       {{ end }}
+    {{ else }}
+      {{/* ジャンルが1種類のみ(カテゴリページ等): 更新日順のフラットなグリッド */}}
+      <div class="labo-shelf">
+        <h2 class="labo-shelf__heading">{{ .Title }}</h2>
+        <div class="labo-shelf__grid">
+          {{ range .Data.Pages.ByDate.Reverse }}
+            {{ partial "labo-card.html" . }}
+          {{ end }}
+        </div>
+      </div>
     {{ end }}
   </div>
 {{ end }}

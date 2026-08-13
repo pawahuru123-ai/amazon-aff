@@ -148,6 +148,125 @@ html.theme--dark .archive__list-title {
   padding-bottom: 0.2em;
 }
 
+/* 記事一覧: Amazon商品棚風のセクション+カードグリッド (labo-*) */
+.labo-archive {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 0.5em;
+}
+.labo-shelf {
+  margin-bottom: 2.2em;
+}
+.labo-shelf__heading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+  color: var(--labo-accent-dark);
+  border-bottom: 2px solid var(--labo-accent);
+  padding-bottom: 0.35em;
+  margin-bottom: 1em;
+  font-size: 1.15em;
+}
+html.theme--dark .labo-shelf__heading {
+  color: var(--labo-accent);
+}
+.labo-shelf__more {
+  margin-left: auto;
+  font-size: 0.7em;
+  font-weight: 600;
+  color: var(--labo-accent-dark) !important;
+  white-space: nowrap;
+}
+html.theme--dark .labo-shelf__more {
+  color: var(--labo-accent) !important;
+}
+.labo-shelf__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1em;
+}
+
+.labo-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--labo-card-bg);
+  border: 1px solid var(--labo-card-border);
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+}
+.labo-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  border-color: var(--labo-accent);
+  transform: translateY(-3px);
+}
+.labo-card__thumb-wrap {
+  aspect-ratio: 1 / 1;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8em;
+}
+html.theme--dark .labo-card__thumb-wrap {
+  background: #f4f4f4;
+}
+.labo-card__thumb {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.labo-card__thumb--placeholder {
+  font-size: 2.5em;
+  color: var(--labo-card-border);
+}
+.labo-card__body {
+  padding: 0.8em 0.9em 0.9em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  flex: 1;
+}
+.labo-card__title {
+  font-size: 0.88em;
+  font-weight: 600;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.labo-card__desc {
+  font-size: 0.75em;
+  opacity: 0.7;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.labo-card__meta {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  flex-wrap: wrap;
+}
+.labo-card__badge {
+  font-size: 0.7em;
+  font-weight: 700;
+  color: #fff;
+  background: var(--labo-accent);
+  padding: 0.15em 0.6em;
+  border-radius: 999px;
+}
+.labo-card__date {
+  font-size: 0.7em;
+  opacity: 0.6;
+}
+
 /* プロフィール画像にアクセントの縁取り */
 .author__avatar img,
 .profile-picture img,

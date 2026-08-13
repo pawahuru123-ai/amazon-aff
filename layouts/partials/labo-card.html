@@ -1,0 +1,22 @@
+{{/* Amazon商品タイル風の記事カード。1枚 = 1記事。 */}}
+<a class="labo-card" href="{{ .RelPermalink }}" title="{{ .Title }}">
+  <div class="labo-card__thumb-wrap">
+    {{ with .Params.thumbnail }}
+      <img class="labo-card__thumb" src="{{ . }}" alt="{{ $.Title }}" loading="lazy" />
+    {{ else }}
+      <div class="labo-card__thumb labo-card__thumb--placeholder">🛒</div>
+    {{ end }}
+  </div>
+  <div class="labo-card__body">
+    <div class="labo-card__title">{{ .Title }}</div>
+    {{ with .Params.description }}
+      <div class="labo-card__desc">{{ . }}</div>
+    {{ end }}
+    <div class="labo-card__meta">
+      {{ with .Params.categories }}
+        <span class="labo-card__badge">{{ index . 0 }}</span>
+      {{ end }}
+      <span class="labo-card__date">{{ .Date.Format "2006年1月2日" }} 更新</span>
+    </div>
+  </div>
+</a>
