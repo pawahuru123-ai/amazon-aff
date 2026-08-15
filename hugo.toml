@@ -44,7 +44,7 @@ pygmentsCodefencesGuessSyntax = true
 
 [[menu.main]]
   name = "食品・飲料"
-  url = "/categories/食品・飲料/"
+  url = "/categories/食品飲料/"
   parent = "genre"
   weight = 2
 
