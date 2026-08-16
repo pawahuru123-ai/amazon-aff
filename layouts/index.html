@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <div class="labo-hero">
+    <p class="labo-hero__eyebrow">Amazon ・ 楽天 ・ Yahoo!ショッピング 徹底比較</p>
+    <h1 class="labo-hero__title">その1本、<br class="labo-hero__br">実は他のモールの方が安いかも。</h1>
+    <p class="labo-hero__lead">
+      日用品から食品まで、実際に投稿された購入者レビューだけを読み込んで、
+      3モールの価格を1個・1枚・1mlあたりの単価でフェアに比較しています。
+    </p>
+    <div class="labo-hero__cta">
+      <a href="/post/" class="labo-hero__btn">比較記事を見る &rarr;</a>
+    </div>
+    <ul class="labo-hero__badges">
+      <li>✅ 捏造なし・実レビューのみ掲載</li>
+      <li>✅ 単価換算でフェアに比較</li>
+      <li>✅ Amazon SP-APIで正規取得した実勢価格</li>
+    </ul>
+  </div>
+
+  {{ partial "labo-shelves.html" . }}
+{{ end }}

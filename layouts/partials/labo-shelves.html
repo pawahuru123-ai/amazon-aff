@@ -1,0 +1,28 @@
+{{/* 「最新の更新」+ジャンル別の棚グリッドをまとめて描画する共通パーシャル。
+     list.html(/post/一覧)とホームページの両方から呼ぶ。
+     呼び出し元は $.Site.Taxonomies.categories を渡す想定はせず、内部で毎回引く。 */}}
+{{ $genres := .Site.Taxonomies.categories }}
+<div class="labo-shelves">
+  <div class="labo-shelf">
+    <h2 class="labo-shelf__heading">🆕 最新の更新</h2>
+    <div class="labo-shelf__grid">
+      {{ range first 8 (.Site.RegularPages.ByDate.Reverse) }}
+        {{ partial "labo-card.html" . }}
+      {{ end }}
+    </div>
+  </div>
+
+  {{ range $name, $weightedPages := $genres }}
+    <div class="labo-shelf">
+      <h2 class="labo-shelf__heading">
+        📂 {{ $name }}
+        <a class="labo-shelf__more" href="/categories/{{ $name | urlize }}/">すべて見る &rarr;</a>
+      </h2>
+      <div class="labo-shelf__grid">
+        {{ range ($weightedPages.Pages.ByDate.Reverse) }}
+          {{ partial "labo-card.html" . }}
+        {{ end }}
+      </div>
+    </div>
+  {{ end }}
+</div>

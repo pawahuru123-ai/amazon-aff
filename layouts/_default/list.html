@@ -22,30 +22,7 @@
     {{ end }}"
   >
     {{ if $showByGenre }}
-      {{/* 最新の更新(全ジャンル横断、日付降順で最大8件) */}}
-      <div class="labo-shelf">
-        <h2 class="labo-shelf__heading">🆕 最新の更新</h2>
-        <div class="labo-shelf__grid">
-          {{ range first 8 (.Data.Pages.ByDate.Reverse) }}
-            {{ partial "labo-card.html" . }}
-          {{ end }}
-        </div>
-      </div>
-
-      {{/* ジャンル別(カテゴリ別)に棚分け。各ジャンル内は更新日降順 */}}
-      {{ range $name, $weightedPages := $genres }}
-        <div class="labo-shelf">
-          <h2 class="labo-shelf__heading">
-            📂 {{ $name }}
-            <a class="labo-shelf__more" href="/categories/{{ $name | urlize }}/">すべて見る &rarr;</a>
-          </h2>
-          <div class="labo-shelf__grid">
-            {{ range ($weightedPages.Pages.ByDate.Reverse) }}
-              {{ partial "labo-card.html" . }}
-            {{ end }}
-          </div>
-        </div>
-      {{ end }}
+      {{ partial "labo-shelves.html" . }}
     {{ else }}
       {{/* ジャンルが1種類のみ(カテゴリページ等): 更新日順のフラットなグリッド */}}
       <div class="labo-shelf">

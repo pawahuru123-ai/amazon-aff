@@ -148,6 +148,71 @@ html.theme--dark .archive__list-title {
   padding-bottom: 0.2em;
 }
 
+/* ホームページ: キャッチーなヒーローセクション (labo-hero) */
+.labo-hero {
+  max-width: 760px;
+  margin: 1.5em auto 2.5em;
+  padding: 0 0.5em;
+  text-align: center;
+}
+.labo-hero__eyebrow {
+  color: var(--labo-accent);
+  font-weight: 700;
+  font-size: 0.85em;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.6em;
+}
+.labo-hero__title {
+  font-size: 2em;
+  line-height: 1.4;
+  font-weight: 800;
+  margin: 0 0 0.6em;
+}
+.labo-hero__br {
+  display: none;
+}
+@media (min-width: 480px) {
+  .labo-hero__br {
+    display: inline;
+  }
+}
+.labo-hero__lead {
+  font-size: 1.02em;
+  opacity: 0.8;
+  line-height: 1.8;
+  max-width: 560px;
+  margin: 0 auto 1.4em;
+}
+.labo-hero__cta {
+  margin-bottom: 1.4em;
+}
+.labo-hero__btn {
+  display: inline-block;
+  padding: 0.75em 1.8em;
+  border-radius: 999px;
+  background: var(--labo-accent);
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  font-size: 1.02em;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.labo-hero__btn:hover {
+  background: var(--labo-accent-dark);
+  transform: translateY(-2px);
+}
+.labo-hero__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5em 1.2em;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.85em;
+  opacity: 0.75;
+}
+
 /* 記事一覧: Amazon商品棚風のセクション+カードグリッド (labo-*) */
 .labo-archive {
   max-width: 1100px;
